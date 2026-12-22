@@ -1,0 +1,3 @@
+# Dependencies for train_subclasses.py
+Pillow==12.3.0
+ultralytics==8.4.164
