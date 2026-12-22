@@ -1,0 +1,21 @@
+# Original images and CVAT exports
+/beach/
+/beach_final_v1/
+/male/
+/male_20261112/
+/*.[jJ][pP][gG]
+/*.[jJ][pP][eE][gG]
+/*.[pP][nN][gG]
+
+# Prepared data, model weights, and training or prediction outputs
+/prepared_data/
+/subclass_yolo/
+/runs/
+/weights/
+*.pt
+
+# Local Python environments and caches
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
